@@ -4,6 +4,7 @@
 #include <dlfcn.h>
 #include <link.h>
 #include <sys/prctl.h>
+#include <unistd.h>
 #include <string.h>
 #include "imgui.h"
 #include "imgui_impl_opengl3.h"
