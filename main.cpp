@@ -9,7 +9,7 @@
 #include "imgui.h"
 #include "imgui_impl_opengl3.h"
 #include "And64InlineHook.hpp"
-#include "menu.cpp"
+void DrawMenu();
 
 #define LOG_TAG "GM_V2"
 #define LOGI(...) __android_log_print(ANDROID_LOG_INFO, LOG_TAG, __VA_ARGS__)
